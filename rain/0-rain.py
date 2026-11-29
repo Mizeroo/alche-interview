@@ -1,10 +1,10 @@
+
 #!/usr/bin/python3
-# Calculate the amount of rainwater retained between walls.
+"""Calculate the amount of rainwater retained between walls."""
 
 
 def rain(walls):
-    """
-    Calculate how much rainwater can be trapped between walls.
+    """Calculate how much rainwater can be trapped between walls.
 
     Args:
         walls: A list of non-negative integers representing wall heights.
